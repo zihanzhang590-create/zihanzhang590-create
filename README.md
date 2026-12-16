@@ -19,21 +19,31 @@
 - 🎓 Sophomore CS student, learning by building real things
 - 🤖 Into AI agents, LLM tooling, prompt / roleplay systems and self-hosted AI services
 - 🛠️ I build and self-host tools such as QQ bot bridges, DeepSeek Harness plugins and local AI gateways
+- 🔗 Recently linked a cloud agent (Muse) with my local DeepSeek Harness over Tailscale, so the two agents can hand tasks to each other
 - 📚 Currently working through mathematics, data structures & algorithms, CSAPP / OSTEP, Linux and Git
 - 🎮 Also into playful web projects and Delta Force
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
 ### [openmuse-workbuddy](https://github.com/zihanzhang590-create/openmuse-workbuddy)
+把本机已登录的 **WorkBuddy** 变成 OpenAI 兼容 API，供 **OpenMuse** 以及任意 OpenAI 客户端使用。本地监听、SSE 流式、工具调用透传，附 Windows 一键启动器。
+`Node.js` · `OpenAI-compatible API` · `Local proxy`
 
-把本机已登录的 **WorkBuddy** 变成 OpenAI 兼容 API，供 **OpenMuse** 以及任意 OpenAI 客户端使用。
+### [lucky-star-muse-skills](https://github.com/zihanzhang590-create/lucky-star-muse-skills)
+我自己写的 Muse 技能包：AI 内容副业流水线、GitHub 技能安全审查、每周复盘，外加一个离线密钥扫描工具，上传前先扫一遍。
+`Muse skills` · `Python` · `Secret scanner`
 
-- Aggregates WorkBuddy CN & Global model catalogs with region-prefixed model IDs
-- OpenAI-compatible `/v1/models` and `/v1/chat/completions`, with SSE streaming and tool-call passthrough
-- Local-only by default (`127.0.0.1`), no cookies or keys to fill in
-- Windows one-click launcher included
+### [dsh-web-launcher](https://github.com/zihanzhang590-create/dsh-web-launcher)
+DeepSeek Harness 的 Windows 桌面启动器：一键以独立应用窗口打开 DSH，并自动获取登录链接。
+`PowerShell` · `DeepSeek Harness` · `Windows`
 
-`Node.js` · `OpenAI-compatible API` · `Local proxy` · `OpenMuse` · `WorkBuddy`
+### [dsh-plugin-adaptation-notes](https://github.com/zihanzhang590-create/dsh-plugin-adaptation-notes)
+DSH 插件版本适配踩坑笔记：版本对齐、插件兼容排查、qq-bridge 安装说明与实测修复记录（已脱敏）。
+`Notes` · `DeepSeek Harness` · `QQ bot`
+
+### [delta-force-wish-machine](https://github.com/zihanzhang590-create/delta-force-wish-machine)
+三角洲物资许愿机：只有非洲之心和海洋之泪可以点的恶搞许愿网页，带二维码、局域网/公网分享与离线单文件版。
+`HTML` · `Delta Force` · `Just for fun`
 
 ## 🧰 Tech stack
 
@@ -55,6 +65,7 @@
 - 🔭 Building a portfolio project on top of a 12-week CS foundations plan
 - 📖 Reproducing Java textbook experiments as compilable files with one-click run scripts
 - 🧪 Experimenting with agent presets and roleplay personas for QQ bots
+- ✍️ Testing AI tools hands-on and writing up what actually works
 
 ---
 
