@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm YG 👋
+# Hi, I'm Lucky Star ⭐
 
 ### 张子涵 · 大二计算机科学学生
 
