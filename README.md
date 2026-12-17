@@ -25,6 +25,11 @@
 
 ## 🚀 Featured projects
 
+### ⭐ Flagship
+
+**[muse-hub](https://github.com/zihanzhang590-create/muse-hub)** — Local-first control center for multiple Muse accounts, DSH bridge sessions, weekly quota, shared agent memory and direct AI video generation. 我投入最多心血的项目：把多个 Muse 账号、本地 DSH 桥接会话、额度、共享记忆和视频生成收进一个本地优先的控制台。
+`Local-first` · `Multi-agent` · `Control center` · `Shared memory`
+
 ### 🎨 Agent workflows
 
 **[image-flow](https://github.com/zihanzhang590-create/image-flow)** — Spec-first two-agent image generation workflow: dispatch jobs over a bridge session, retrieve images, run visual QA, and archive sha256 manifests. 云端生图、本地验收的双 agent 生图流水线。
@@ -33,8 +38,8 @@
 **[video-flow](https://github.com/zihanzhang590-create/video-flow)** — Spec-first dual-agent AI video workflow: storyboard → bridge dispatch → delivery fetch → ffmpeg QA → sha256 manifest. 分镜、派单、出片、验收一条龙。
 `Python` · `AI video` · `Storyboard` · `ffmpeg`
 
-**[lucky-star-muse-skills](https://github.com/zihanzhang590-create/lucky-star-muse-skills)** — 我自己写的 Muse 技能包：AI 内容副业流水线、GitHub 技能安全审查、每周复盘、Muse × DSH 双 Agent 桥接，外加一个离线密钥扫描工具，上传前先扫一遍。
-`Muse skills` · `Python` · `Secret scanner`
+**[lucky-star-muse-skills](https://github.com/zihanzhang590-create/lucky-star-muse-skills)** — 我自己写的 Muse 技能包，全部来自实测踩坑：AI 内容副业流水线、技能安全审查、Muse × DSH 双 agent 桥接、视频原片链接交付、会话超限迁移、Concat 安装避坑，外加离线密钥扫描工具。
+`Muse skills` · `Python` · `Secret scanner` · `Field-tested`
 
 ### 🛠️ Local tools
 
