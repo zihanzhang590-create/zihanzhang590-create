@@ -33,7 +33,7 @@
 **[video-flow](https://github.com/zihanzhang590-create/video-flow)** — Spec-first dual-agent AI video workflow: storyboard → bridge dispatch → delivery fetch → ffmpeg QA → sha256 manifest. 分镜、派单、出片、验收一条龙。
 `Python` · `AI video` · `Storyboard` · `ffmpeg`
 
-**[lucky-star-muse-skills](https://github.com/zihanzhang590-create/lucky-star-muse-skills)** — 我自己写的 Muse 技能包：AI 内容副业流水线、GitHub 技能安全审查、每周复盘，外加一个离线密钥扫描工具，上传前先扫一遍。
+**[lucky-star-muse-skills](https://github.com/zihanzhang590-create/lucky-star-muse-skills)** — 我自己写的 Muse 技能包：AI 内容副业流水线、GitHub 技能安全审查、每周复盘、Muse × DSH 双 Agent 桥接，外加一个离线密钥扫描工具，上传前先扫一遍。
 `Muse skills` · `Python` · `Secret scanner`
 
 ### 🛠️ Local tools
